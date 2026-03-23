@@ -35,6 +35,5 @@ This project focuses on analyzing customer purchasing behavior using the **RFM (
 ---
 
 ### 🖼️ Dashboard Preview
-*(Tip: Once you finish your Tableau dashboard, take a screenshot and replace the placeholder below)*
 
 ![Dashboard Screenshot](https://via.placeholder.com/800x400?text=Insert+Your+Tableau+Dashboard+Screenshot+Here)
